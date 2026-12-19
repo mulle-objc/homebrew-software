@@ -2,7 +2,7 @@ class MulleClangProject < Formula
   desc "Objective-C compiler for the mulle-kybernetik runtime"
   homepage "https://github.com/mulle-cc/mulle-clang-project"
   license "BSD-3-Clause"
-  version "23.1.7.0"
+  version "23.1.7.1"
 #  revision 1
   head "https://github.com/mulle-cc/mulle-clang-project.git", branch: "mulle/17.0.6"
 
@@ -30,11 +30,11 @@ class MulleClangProject < Formula
 #    3. Run shasum over it `shasum -a 256 -b 22.1.8.7.tar.gz`
 #    4. Remove bottle urls
 #
-  url "https://github.com/mulle-cc/mulle-clang-project/releases/download/23.1.7.0/mulle-clang-project-23.1.7.0.tar.gz"
-  sha256 "a6fbe595a76fb7466316565141fd1957858acb68ecc7c334ed88a47c280a5a74"
+  url "https://github.com/mulle-cc/mulle-clang-project/releases/download/23.1.7.1/mulle-clang-project-23.1.7.1.tar.gz"
+  sha256 "a82b23e98bfdfd330696f71c99f6f0cb10418af26ebcb2afa607d6a1bd4f857d"
 
   def vendor
-    "mulle-clang 23.1.7.0 (runtime-load-version: 21)"
+    "mulle-clang 23.1.7.1 (runtime-load-version: 21)"
   end
 
 #
@@ -55,11 +55,11 @@ class MulleClangProject < Formula
 #            codeon@www262.your-server.de:public_html/_site/bottles/
 #
   bottle do
-    root_url "https://github.com/mulle-cc/mulle-clang-project/releases/download/23.1.7.0/"
-    sha256 cellar: :any, arm64_golden_gate: "f0988687f9f98c8d45d95792516e0d1a34af67f860feeec37155a88b3651aba1"
-    sha256 cellar: :any, arm64_sequoia: "10ed8e46334e076989cec953f77a47081ba19103376558e8660bd984618ff816"
-    sha256 cellar: :any, arm64_sonoma: "4ce84c7fdd95bcc421953a56baae0f3ae877169be57cfa72ad20b129d9261b14"
-    sha256 cellar: :any, arm64_tahoe: "a4052f8a6023d24ea3bcb8ecafc5fb8509fe5a11a419e2b9efcbc5f4933f34da"
+    root_url "https://github.com/mulle-cc/mulle-clang-project/releases/download/23.1.7.1/"
+    sha256 cellar: :any, arm64_golden_gate: "611dae736850f83e1933c7d79c43a68a8336d3252248617b660bf22e9724fd65"
+    sha256 cellar: :any, arm64_sequoia: "15c212a254a00d8e240f6915b0d0175202613c67a094cd2c78703fd0600bd1d3"
+    sha256 cellar: :any, arm64_sonoma: "be40fef1a6d25b87bcdd04fe2fae1863cc149606f6423b99b1580a4ccf39925e"
+    sha256 cellar: :any, arm64_tahoe: "845aa3364a34e06ad9dacbfe4000fd8d0de74cc627a37cb4bad74f249db1fc73"
   end
 
 #
